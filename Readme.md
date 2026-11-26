@@ -31,18 +31,18 @@ Thanks,
 --min
 
 # Version History
-
-v15. Pulled from old Intrafoundation.com archive and repackaged for Visual Studio 2015 and Github hosting.
-v14. November 2004. Recompile and new installation software.
-v13. August 2004
-v11-v12.
-v6-v10. May 2003
-v5.
+
+## v15. Pulled from old Intrafoundation.com archive and repackaged for Visual Studio 2015 and Github hosting.
+## v14. November 2004. Recompile and new installation software.
+## v13. August 2004
+## v11-v12.
+## v6-v10. May 2003
+## v5.
 Fixed the migration bug. Now the patterns are very different. in default mode,
 It seems that tribes naturally start to pick up a swirling pattern of birth/migration.
 This causes wave after wave of expansion to be thrown out.
-v4. Sunday. Fixed several bugs and added a few more menu options. I really should change the herd-migration routines to use a bresham line alg to get rid of the artifacting, but I really just don’t have any more time to fool with it now. Maybe later.
-v3. Saturday. March 2003. First public release.
+## v4. Sunday. Fixed several bugs and added a few more menu options. I really should change the herd-migration routines to use a bresham line alg to get rid of the artifacting, but I really just don’t have any more time to fool with it now. Maybe later.
+## v3. Saturday. March 2003. First public release.
 The code is very... NEW is a good way to describe it.
 It's literally only something fun to do Friday night/Saturday after all.
-v2. Friday. I miss version 2 (Friday night's) because a serious bug in it caused a directional bias producing some very lovely "cloud formations" to be generated.
+## v2. Friday. I miss version 2 (Friday night's) because a serious bug in it caused a directional bias producing some very lovely "cloud formations" to be generated.
