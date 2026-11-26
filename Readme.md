@@ -3,6 +3,17 @@
 ## Intrafoundation Software
 ### http://www.intrafoundation.com/product/AMOS
 
+## .NET 10 WinForms edition
+
+The repository now includes a C# WinForms port of the A-MOS simulation. To build and run it on Windows with the .NET 10 SDK:
+
+```powershell
+dotnet build .\AMOS.WinForms.sln
+dotnet run --project .\AMOS.WinForms\AMOS.WinForms.csproj
+```
+
+The original C++ sources and Visual Studio project remain in the repository. The WinForms edition preserves the simulation rules and the main controls, including migration strategies, tribe count, birth-food settings, speed, generation batching, map events, and sound cues.
+
 A-MOS was a simple experiment over a weekend in May 2003 on Artificial Life/World algorithms (A-Life and A-World).
 
 It is a small C++ application that runs under Windows NT/98/2000/XP.

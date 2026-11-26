@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>..\AMOS.ICO</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\Readme.md" Link="Readme.md" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\AMOS.ICO" Link="AMOS.ICO" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\start.wav" Link="start.wav" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\death.wav" Link="death.wav" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\totaldeath.wav" Link="totaldeath.wav" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
